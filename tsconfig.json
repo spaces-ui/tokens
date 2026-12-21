@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "strict": false,
+    "target": "ESNext",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "esModuleInterop": true,
+    "removeComments": false,
+    "allowSyntheticDefaultImports": true,
+    "noUncheckedSideEffectImports": false,
+    "noUnusedLocals": true,
+    "noUnusedParameters": false,
+    "lib": ["ES2023", "DOM"],
+    "types": ["*"],
+    "declaration": true,
+    "paths": {
+      "*": ["./src/*"]
+    },
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "outDir": "./dist",
+    "isolatedModules": true,
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "isolatedDeclarations": true,
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true
+  },
+  "exclude": ["docs/**/*", "dist/**/*"]
+}
