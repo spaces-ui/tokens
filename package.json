@@ -8,6 +8,7 @@
   "main": "./utils/descriptions.cjs",
   "scripts": {
     "build": "mkdir -p dist && yarn build:script && yarn swc",
+    "docs:build": "yarn build && node docs/build.ts",
     "build:local": "yarn build && yarn clear:dist",
     "prepublishOnly": "echo 'Do not publish from the repository root: run \"yarn build\" and publish from dist/' && exit 1",
     "clean-build": "yarn clear:src && yarn build",

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Spaces UI – дизайн-токени</title>
+    <meta name="description" content="Дизайн-токени Spaces UI: кольори, розміри, типографіка та анімації." />
+    <link rel="icon" href="favicon.ico" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Дизайн-токени Spaces UI</h1>
+      <nav>
+        <a href="https://spaces-ui.github.io/ui/">Документація</a>
+        <a href="https://spaces-ui.github.io/icons/">Іконки</a>
+        <a href="https://github.com/spaces-ui/tokens">GitHub</a>
+      </nav>
+    </header>
+    <main>
+      <p>
+        Значення CSS-змінних для кожної теми. Натисніть на токен, щоб скопіювати
+        <code>var(…)</code>.
+      </p>
+      <form id="filters">
+        <label>Тема <select id="theme"></select></label>
+        <label>Пошук <input id="search" type="search" placeholder="color_background" /></label>
+        <a id="css" href="">CSS-файл теми</a>
+      </form>
+      <p id="status" role="status"></p>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Токен</th>
+            <th scope="col">Значення</th>
+          </tr>
+        </thead>
+        <tbody id="tokens"></tbody>
+      </table>
+    </main>
+    <script type="module" src="app.mjs"></script>
+  </body>
+</html>

@@ -1,0 +1,113 @@
+:root {
+	color-scheme: light dark;
+	--accent: light-dark(#4f46e5, #a5b4fc);
+	--border: light-dark(#e3e5e8, #363738);
+	--muted: light-dark(#5d6067, #a4a7ad);
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	max-width: 1100px;
+	margin: 0 auto;
+	padding: 24px 16px 64px;
+	font:
+		16px / 1.5 system-ui,
+		sans-serif;
+}
+
+header {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 24px;
+	align-items: baseline;
+	justify-content: space-between;
+}
+
+h1 {
+	margin: 0;
+	font-size: 28px;
+}
+
+nav {
+	display: flex;
+	gap: 16px;
+}
+
+a {
+	color: var(--accent);
+}
+
+form {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px 24px;
+	align-items: center;
+	padding: 12px 0;
+}
+
+select,
+input {
+	margin-inline-start: 6px;
+	padding: 6px 10px;
+	font: inherit;
+	border: 1px solid var(--border);
+	border-radius: 8px;
+}
+
+#status {
+	min-height: 24px;
+	margin: 0 0 8px;
+	color: var(--muted);
+}
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+	table-layout: fixed;
+}
+
+th {
+	text-align: start;
+}
+
+th,
+td {
+	padding: 8px 8px 8px 0;
+	vertical-align: top;
+	overflow-wrap: anywhere;
+	border-bottom: 1px solid var(--border);
+}
+
+td {
+	font:
+		14px / 1.5 ui-monospace,
+		monospace;
+}
+
+td button {
+	padding: 0;
+	font: inherit;
+	color: inherit;
+	text-align: start;
+	overflow-wrap: anywhere;
+	cursor: pointer;
+	background: none;
+	border: 0;
+}
+
+td button:hover {
+	color: var(--accent);
+}
+
+.swatch {
+	display: inline-block;
+	width: 16px;
+	height: 16px;
+	margin-inline-end: 8px;
+	vertical-align: -3px;
+	border: 1px solid var(--border);
+	border-radius: 4px;
+}
